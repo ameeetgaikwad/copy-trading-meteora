@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+.next
+.vscode
+.idea
+coverage
+public
+*.d.ts
+package-lock.json
+yarn.lock 
